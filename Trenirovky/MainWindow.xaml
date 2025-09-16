@@ -1,0 +1,26 @@
+﻿<Window x:Class="Trenirovky.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Trenirovky"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid>
+       
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition/>
+
+        </Grid.ColumnDefinitions>
+
+        <StackPanel>
+            <StackPanel.Background>
+                <ImageBrush ImageSource="/i (1).jpg"/>
+            </StackPanel.Background>
+            <Button Content="Sporstman" Click="Button_ClickAddPrepods" Margin="450,50,50,0" Height="40" Background="Tan" FontSize="22" FontFamily="Times New Roman"  FontWeight="Bold"/>
+            <Button Content="Training" Margin="450,50,50,0" Height="40" Background="Tan" FontFamily="Times New Roman" FontSize="22"  FontWeight="Bold"/>
+            <Button Content="Registration" Margin="450,50,50,0" Height="40" Background="Tan" FontFamily="Times New Roman" FontSize="22"  FontWeight="Bold" />
+        </StackPanel>
+
+    </Grid>
+</Window>
